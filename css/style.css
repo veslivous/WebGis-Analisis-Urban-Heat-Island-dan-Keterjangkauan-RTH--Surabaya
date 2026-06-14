@@ -37,7 +37,8 @@ body {
 /* WELCOME SCREEN DENGAN BACKGROUND GAMBAR CANVA */
 .welcome-screen {
     height: calc(100vh - 70px);
-    background-image: url('Background Cover.png'); /* 💡 GANTI INI JADI NAMA FILE GAMBAR BG-MU */
+    /* 💥 PERBAIKAN DI SINI: Ditambah ../ untuk keluar dari folder css, dan menggunakan kutip dua */
+    background-image: url("../img/Background Cover.png"); 
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;

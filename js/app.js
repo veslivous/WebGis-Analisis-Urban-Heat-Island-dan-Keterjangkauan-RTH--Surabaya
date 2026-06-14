@@ -156,16 +156,19 @@ map.addLayer({
         new maplibregl.Popup()
             .setLngLat(e.lngLat)
             .setHTML(`
-                <div style="font-weight:bold; font-size:14px; margin-bottom:5px; border-bottom:2px solid #3498db; padding-bottom:3px; color:#2c3e50;">
-                    Kecamatan ${namaKec}
-                </div>
-                <table class="popup-table" style="width:100%; border-collapse:collapse;">
-                    <tr><td><b>Kelas UHI</b></td><td>: <span style="color:${warnaTeksUHI}; font-weight:bold;">${kelasUHI}</span></td></tr>
-                    <tr><td>Rata-rata LST</td><td>: ${lst} °C</td></tr>
-                    <tr><td>Rata-rata Gabungan</td><td>: ${gabungan}</td></tr>
-                    <tr><td>Luas Wilayah</td><td>: ${luasKec} km²</td></tr>
-                    <tr style="background:#e8f5e9;"><td><b>Luas Keterjangkauan RTH</b></td><td>: <b style="color:#2e7d32;">${luasSNA} Ha</b></td></tr>
-                </table>
+                <div style="padding: 15px; font-family: 'Plus Jakarta Sans', sans-serif; color: #2c3e50; min-width: 220px; box-sizing: border-box;">
+        <div style="font-weight: bold; font-size: 15px; margin-bottom: 8px; border-bottom: 2px solid #e67e22; padding-bottom: 5px; color: #2c3e50;">
+            Kecamatan ${namaKec}
+        </div>
+        
+        <table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+            <tr style="height: 24px;"><td style="color: #2c3e50; padding-right: 5px;"><b>Kelas UHI</b></td><td style="color: #2c3e50;">: <span style="color:${warnaTeksUHI}; font-weight:bold;">${kelasUHI}</span></td></tr>
+            <tr style="height: 24px;"><td style="color: #2c3e50; padding-right: 5px;">Rata-rata LST</td><td style="color: #2c3e50;">: ${lst} °C</td></tr>
+            <tr style="height: 24px;"><td style="color: #2c3e50; padding-right: 5px;">Rata-rata Gabungan</td><td style="color: #2c3e50;">: ${gabungan}</td></tr>
+            <tr style="height: 24px;"><td style="color: #2c3e50; padding-right: 5px;">Luas Wilayah</td><td style="color: #2c3e50;">: ${luasKec} km²</td></tr>
+            <tr style="background: #e8f5e9; height: 26px;"><td style="color: #2c3e50; padding: 2px 5px 2px 5px;"><b>Keterjangkauan RTH</b></td><td style="color: #2e7d32; padding: 2px 0 2px 0;">: <b>${luasSNA} Ha</b></td></tr>
+        </table>
+    </div>
             `)
             .addTo(map);
     });
