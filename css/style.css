@@ -1,0 +1,156 @@
+/* RESET & VARIABLE WARNA GELAP BROWN PREMIUM */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    background-color: #1a1510; /* Latar belakang luar cokelat sangat gelap */
+    color: #e2e8f0; /* Teks terang/soft */
+}
+
+/* NAVIGASI ATAS (DARK BROWN VERSION) */
+.top-nav {
+    height: 70px;
+    background: #231c15; /* Cokelat gelap untuk nav */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    border-bottom: 1px solid #362e26;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.nav-brand { font-weight: 800; font-size: 20px; color: #d6ba99; display: flex; align-items: center; gap: 8px; } /* Cokelat beige untuk brand */
+.nav-brand .text-light { color: #8e7b68; font-weight: 400; }
+.nav-links { list-style: none; display: flex; gap: 30px; }
+.nav-link { 
+    text-decoration: none; color: #b59f8a; font-weight: 600; font-size: 14px;
+    padding: 8px 0; border-bottom: 2px solid transparent; transition: 0.3s;
+}
+.nav-link:hover, .nav-link.active { color: #d6ba99; border-bottom: 2px solid #d6ba99; } /* Cokelat beige untuk link aktif */
+.nav-collab { font-size: 13px; font-weight: 600; color: #b59f8a; background: #362e26; padding: 6px 12px; border-radius: 20px; }
+.menu-toggle { display: none; background: none; border: none; color: white; font-size: 20px; cursor: pointer; }
+
+/* LAYOUT PAGES */
+.page-content { display: none; }
+.page-content.active { display: block; }
+
+/* WELCOME SCREEN DENGAN BACKGROUND GAMBAR CANVA */
+.welcome-screen {
+    height: calc(100vh - 70px);
+    background-image: url('Background Cover.png'); /* 💡 GANTI INI JADI NAMA FILE GAMBAR BG-MU */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 24px;
+    position: relative;
+}
+
+/* OVERLAY UNTUK GAMBAR BACKGROUND AGAR TEKS TERBACA */
+.welcome-screen::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at center, rgba(35, 28, 21, 0.6) 0%, rgba(15, 10, 5, 0.9) 100%); /* Overlay cokelat gelap */
+    z-index: 1;
+}
+
+.welcome-center { position: relative; z-index: 2; }
+.welcome-tag { color: #d6ba99; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; display: block; margin-bottom: 15px;}
+.welcome-screen h1 { font-size: 38px; font-weight: 800; line-height: 1.3; margin-bottom: 20px; color: #ffffff; }
+.welcome-screen p { font-size: 15px; color: #b59f8a; max-width: 650px; margin: 0 auto 40px; line-height: 1.6; }
+.scroll-down-btn { font-size: 12px; color: #64748b; animation: bounce 2s infinite; cursor: pointer; }
+.scroll-down-btn i { margin-top: 8px; font-size: 16px; color: #d6ba99; }
+
+/* KONTEN KARTU INFORMASI (SEMI-DARK BROWN) */
+.container { max-width: 800px; margin: 60px auto; padding: 0 20px; }
+.info-card { 
+    background: #231c15; /* Cokelat gelap untuk kartu */
+    border: 1px solid #362e26; 
+    border-radius: 16px; 
+    padding: 35px; 
+    margin-bottom: 35px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3); 
+}
+.info-card h2 { margin-bottom: 20px; font-size: 20px; color: #ffffff; display: flex; align-items: center; gap: 10px; font-weight: 700; }
+.info-card p { font-size: 14px; line-height: 1.8; color: #b59f8a; margin-bottom: 15px; }
+
+/* KOTAK TEMPAT GAMBAR */
+.image-placeholder-box {
+    width: 100%;
+    background-color: #362e26; /* Cokelat medium untuk kotak gambar */
+    border: 2px dashed #4a3e33;
+    border-radius: 12px;
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-top: 20px;
+    position: relative;
+}
+.image-placeholder-box img { width: 100%; height: auto; object-fit: contain; z-index: 2; }
+.image-fallback-text { position: absolute; text-align: center; color: #64748b; font-size: 13px; z-index: 1; }
+.image-placeholder-box i { font-size: 28px; margin-bottom: 8px; color: #4a3e33; }
+
+/* MAP AREA & PANEL FLOATING PETA (DARK BROWN VERSION) */
+.map-wrapper { height: calc(100vh - 70px); position: relative; }
+#map { width: 100%; height: 100%; }
+.map-overlay { 
+    position: absolute; top: 20px; left: 20px; 
+    background: rgba(35, 28, 21, 0.95); /* Cokelat gelap semi-transparan */
+    border: 1px solid #362e26;
+    padding: 20px; border-radius: 12px; width: 280px; 
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4); z-index: 10; 
+}
+.map-overlay h3 { font-size: 14px; margin-bottom: 12px; color: white; }
+.legend-item { display: flex; align-items: center; gap: 8px; font-size: 12px; margin-top: 8px; color: #b59f8a; }
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.dot.green { background: #10b981; }
+.dot.red { background: #ef4444; }
+.text-brown { color: #d6ba99; } /* Ikon cokelat beige */
+.text-light { color: #8e7b68; }
+
+/* ANIMASI BOUNCE PANAH */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-8px); }
+    60% { transform: translateY(-4px); }
+}
+
+/* ========================================== */
+/* SKRIP RESPONSIVE (UNTUK TAMPILAN HP)       */
+/* ========================================== */
+@media (max-width: 768px) {
+    .top-nav { padding: 0 20px; }
+    .nav-collab { display: none; }
+    .menu-toggle { display: block; }
+    
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px; left: 0; width: 100%;
+        background: #231c15;
+        flex-direction: column;
+        gap: 0; padding: 10px 0;
+        border-bottom: 1px solid #362e26;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+    }
+    .nav-links.active { display: flex; }
+    .nav-link { padding: 15px 24px; display: block; width: 100%; }
+    .nav-link:hover, .nav-link.active { border-bottom: 2px solid transparent; border-left: 4px solid #d6ba99; padding-left: 20px; }
+
+    .welcome-screen h1 { font-size: 26px; }
+    .welcome-screen p { font-size: 13px; }
+    .container { margin: 30px auto; }
+    .info-card { padding: 20px; border-radius: 12px; }
+    .info-card h2 { font-size: 18px; }
+    
+    .map-overlay {
+        width: calc(100% - 40px);
+        top: auto; bottom: 20px; left: 20px;
+    }
+}
